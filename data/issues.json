@@ -1,12 +1,24 @@
 {
- "updated": "2026-12-01T15:49:21+09:00",
+ "updated": "2026-12-02T13:23:53+09:00",
  "folder": "https://drive.google.com/drive/folders/19BDyPjDF4oYOL-E4d4OZybZ4KHDLABZC",
  "issues": [
+  {
+   "no": 135,
+   "id": "1YlxP1SDXqprJWVu6iKeh5ChQKWYyA-Ho",
+   "file": "AIの回し者_No135.pdf",
+   "modified": "Nov 30",
+   "date": "2026-12-02",
+   "theme": "脱・AIポン出しニキ宣言",
+   "subtitle": "AIに血を通わせる",
+   "pages": 1,
+   "landscape": false,
+   "rev": "86317d66"
+  },
   {
    "no": 134,
    "id": "1Gv7FwqWDDHpShqmAd-RJR3DhqjGsBIeP",
    "file": "AIの回し者_No134.pdf",
-   "modified": "4:50 am",
+   "modified": "Nov 30",
    "date": "2026-12-01",
    "theme": "熊舞のバトンを、動画とAIで渡す",
    "subtitle": "「熊舞練習ビューア」つくりました",
