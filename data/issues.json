@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-07T12:25:17+09:00",
+ "updated": "2026-12-09T11:33:24+09:00",
  "folder": "https://drive.google.com/drive/folders/19BDyPjDF4oYOL-E4d4OZybZ4KHDLABZC",
  "issues": [
+  {
+   "no": 140,
+   "id": "121_WIwJrYRsSL6dHxAHt-EnU3ZU5_3kV",
+   "file": "AIの回し者_No140.pdf",
+   "modified": "Dec 7",
+   "date": "2026-12-09",
+   "theme": "知っている人ほど、AIは化ける",
+   "subtitle": "「何でも自分で」の国のAI活用",
+   "pages": 1,
+   "landscape": false,
+   "rev": "ebfeb497"
+  },
+  {
+   "no": 139,
+   "id": "1UIx04xyMOUNWH0L5qvCncf2civGXdUXz",
+   "file": "AIの回し者_No139.pdf",
+   "modified": "Dec 7",
+   "date": "2026-12-08",
+   "theme": "ないなら、作る。",
+   "subtitle": "父の「麻雀やりたい」に、広告も課金もない麻雀で応えました",
+   "pages": 1,
+   "landscape": false,
+   "rev": "21d76d4b"
+  },
   {
    "no": 138,
    "id": "1T8sb-FHDb7jlCrxBBuVv89D2mLiZHFR9",
